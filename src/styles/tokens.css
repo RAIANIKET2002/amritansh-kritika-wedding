@@ -1,0 +1,30 @@
+:root {
+  /* Primary Royal Heritage Palette */
+  --color-ivory: #F7F0E4;
+  --color-cream: #EFE2CC;
+  --color-brown: #493226;
+
+  /* Accents */
+  --color-gold: #A77B42;
+  --color-champagne: #D4B477;
+  --color-soft-rose: #D9A9A0;
+  --color-dusty-blush: #E8D2C9;
+
+  /* Rich Contrast Jewel & Heritage Tones */
+  --color-emerald: #183D32;
+  --color-forest: #244B3C;
+  --color-burgundy: #713B43;
+  --color-midnight: #30231F;
+
+  /* Supporting Text Tones */
+  --color-brown-muted: #6B5244;
+  --color-ivory-muted: #E4D7C3;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-devanagari: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Transitions */
+  --ease-royal: cubic-bezier(0.22, 1, 0.36, 1);
+}

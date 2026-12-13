@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-brown);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-brown);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-devanagari {
+    font-family: var(--font-devanagari);
+    line-height: 1.68;
+  }
+}
+
+/* Warm ivory sunlit palace paper */
+.paper-ivory {
+  background-color: var(--color-ivory);
+  background-image:
+    radial-gradient(circle at 50% 18%, rgba(212, 180, 119, 0.22) 0%, transparent 58%),
+    radial-gradient(circle at 15% 80%, rgba(217, 169, 160, 0.16) 0%, transparent 50%),
+    radial-gradient(circle at 85% 75%, rgba(239, 226, 204, 0.55) 0%, transparent 55%);
+}
+
+/* Royal Emerald atmospheric jewel backdrop */
+.bg-royal-emerald {
+  background-color: var(--color-emerald);
+  background-image:
+    radial-gradient(circle at 50% 25%, rgba(36, 75, 60, 0.85) 0%, rgba(24, 61, 50, 0.96) 65%, #122E25 100%);
+}
+
+/* Midnight Brown sacred candlelit backdrop */
+.bg-midnight-royal {
+  background-color: var(--color-midnight);
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(167, 123, 66, 0.18) 0%, rgba(48, 35, 31, 0.96) 60%, #231815 100%);
+}
+
+/* Muted Burgundy romantic Swayamvar backdrop */
+.bg-burgundy-royal {
+  background-color: var(--color-burgundy);
+  background-image:
+    radial-gradient(circle at 50% 30%, rgba(217, 169, 160, 0.16) 0%, rgba(113, 59, 67, 0.96) 65%, #582B32 100%);
+}
+
+/* Antique opened invitation parchment */
+.parchment-letter {
+  background: linear-gradient(
+    155deg,
+    #FCF8F1 0%,
+    #F7F0E4 48%,
+    #EFE2CC 100%
+  );
+  box-shadow:
+    0 28px 70px -18px rgba(18, 12, 10, 0.55),
+    0 4px 18px -2px rgba(212, 180, 119, 0.25),
+    inset 0 0 0 1px rgba(167, 123, 66, 0.35);
+}
+
+/* Subtle gold foil shimmer effect */
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    110deg,
+    #825D2E 0%,
+    #A77B42 28%,
+    #D4B477 48%,
+    #A77B42 68%,
+    #825D2E 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7s ease-in-out infinite;
+}
+
+.champagne-shimmer-text {
+  background: linear-gradient(
+    110deg,
+    #C49E5B 0%,
+    #D4B477 32%,
+    #F7F0E4 50%,
+    #D4B477 68%,
+    #C49E5B 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7s ease-in-out infinite;
+}
+
+.wax-seal-shimmer {
+  background: radial-gradient(circle at 32% 30%, #D4B477 0%, #A77B42 50%, #7A5628 100%);
+  box-shadow:
+    0 10px 24px rgba(48, 35, 31, 0.38),
+    inset 0 2px 5px rgba(247, 240, 228, 0.5),
+    inset 0 -3px 6px rgba(48, 35, 31, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .gold-shimmer-text {
+    animation: none;
+    background: none;
+    color: var(--color-gold);
+  }
+  .champagne-shimmer-text {
+    animation: none;
+    background: none;
+    color: var(--color-champagne);
+  }
+}
